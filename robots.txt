@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://t-rock-roofing.vercel.app/sitemap.xml

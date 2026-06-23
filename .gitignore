@@ -1,0 +1,13 @@
+# Internal working docs (not part of the deployable site)
+CONTENT_DOSSIER.md
+DESIGN.md
+DESIGN_NOTES.md
+current-site-analysis.md
+transformation-plan.md
+ASSET_USAGE_REPORT.md
+
+# OS / scratch
+.DS_Store
+*.mjs
+.claude/
+node_modules/
